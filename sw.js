@@ -1,4 +1,4 @@
-const CACHE_NAME = 'valentine-v2';
+const CACHE_NAME = 'valentine-v3';
 const ASSETS = [
     '/valentine/',
     '/valentine/index.html',
