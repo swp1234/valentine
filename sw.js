@@ -1,4 +1,4 @@
-const CACHE_NAME = 'valentine-v3';
+const CACHE_NAME = 'valentine-v3-bridge225';
 const ASSETS = [
     '/valentine/',
     '/valentine/index.html',
