@@ -1,33 +1,10 @@
-const CACHE_NAME = 'valentine-v6-bridge225-pngld-viral1';
-const ASSETS = [
-    '/valentine/',
-    '/valentine/index.html',
-    '/valentine/css/style.css',
-    '/valentine/js/data.js',
-    '/valentine/js/app.js',
-    '/valentine/manifest.json',
-    '/valentine/icon-192.svg',
-    '/valentine/icon-512.svg'
-];
-
-self.addEventListener('install', e => {
-    e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(ASSETS)));
-    self.skipWaiting();
-});
-
-self.addEventListener('activate', e => {
-    e.waitUntil(caches.keys().then(keys =>
-        Promise.all(keys.filter(k => k !== CACHE_NAME).map(k => caches.delete(k)))
-    ));
-    self.clients.claim();
-});
-
-self.addEventListener('fetch', e => {
-    e.respondWith(
-        fetch(e.request).then(r => {
-            const c = r.clone();
-            caches.open(CACHE_NAME).then(cache => cache.put(e.request, c));
-            return r;
-        }).catch(() => caches.match(e.request))
-    );
+// The app is retired: remove what it stored on the device, then leave.
+self.addEventListener('install', () => self.skipWaiting());
+self.addEventListener('activate', (event) => {
+  event.waitUntil((async () => {
+    const names = await caches.keys();
+    await Promise.all(names.filter((name) => name.startsWith('valentine')).map((name) => caches.delete(name)));
+    await self.clients.claim();
+    await self.registration.unregister();
+  })());
 });
