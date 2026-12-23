@@ -12,7 +12,8 @@
     "meta2": "⭐ 별자리 궁합",
     "meta3": "💌 사랑 유형",
     "button": "테스트 시작하기",
-    "count": "{count}명이 테스트했어요"
+    "count": "{count}명이 테스트했어요",
+    "timeBadge": "⏱️ 1분이면 완료!"
   },
   "input": {
     "myInfo": "💕 나의 정보",

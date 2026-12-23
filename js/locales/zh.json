@@ -12,7 +12,8 @@
     "meta2": "⭐ 星座配对",
     "meta3": "💌 爱情类型",
     "button": "开始测试",
-    "count": "{count}人已测试"
+    "count": "{count}人已测试",
+    "timeBadge": "⏱️ 约1分钟完成"
   },
   "input": {
     "myInfo": "💕 我的信息",

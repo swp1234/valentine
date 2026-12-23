@@ -12,7 +12,8 @@
     "meta2": "⭐ Burç Uyumluluğu",
     "meta3": "💌 Aşk Tipi",
     "button": "Testi Başlat",
-    "count": "{count} kişi test etti"
+    "count": "{count} kişi test etti",
+    "timeBadge": "⏱️ Yaklaşık 1 dakika"
   },
   "input": {
     "myInfo": "💕 Benim Bilgilerim",

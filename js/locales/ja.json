@@ -12,7 +12,8 @@
     "meta2": "⭐ 星座相性",
     "meta3": "💌 恋愛タイプ",
     "button": "テストを開始",
-    "count": "{count}人がテスト済み"
+    "count": "{count}人がテスト済み",
+    "timeBadge": "⏱️ 約1分で完了"
   },
   "input": {
     "myInfo": "💕 私の情報",

@@ -12,7 +12,8 @@
     "meta2": "⭐ Kompatibilitas Zodiak",
     "meta3": "💌 Jenis Cinta",
     "button": "Mulai Tes",
-    "count": "{count} orang telah menguji"
+    "count": "{count} orang telah menguji",
+    "timeBadge": "⏱️ Cukup 1 menit"
   },
   "input": {
     "myInfo": "💕 Informasi Saya",

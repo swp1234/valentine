@@ -12,7 +12,8 @@
     "meta2": "⭐ Zodiac Compatibility",
     "meta3": "💌 Love Type",
     "button": "Start Test",
-    "count": "{count} people tested"
+    "count": "{count} people tested",
+    "timeBadge": "⏱️ Takes about 1 minute"
   },
   "input": {
     "myInfo": "💕 My Information",

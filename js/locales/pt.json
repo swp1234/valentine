@@ -12,7 +12,8 @@
     "meta2": "⭐ Compatibilidade de Zodíaco",
     "meta3": "💌 Tipo de Amor",
     "button": "Começar Teste",
-    "count": "{count} pessoas fizeram o teste"
+    "count": "{count} pessoas fizeram o teste",
+    "timeBadge": "⏱️ Leva 1 minuto"
   },
   "input": {
     "myInfo": "💕 Minhas Informações",

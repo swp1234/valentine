@@ -12,7 +12,8 @@
     "meta2": "⭐ Sternzeichen-Kompatibilität",
     "meta3": "💌 Liebestyp",
     "button": "Test starten",
-    "count": "{count} Menschen haben getestet"
+    "count": "{count} Menschen haben getestet",
+    "timeBadge": "⏱️ Dauert etwa 1 Minute"
   },
   "input": {
     "myInfo": "💕 Meine Informationen",
